@@ -74,9 +74,9 @@ Each module is responsible for its respective operations, while shared configura
 
 ## Project Status
 
-**Current Stage:** Initial Development
+**Current Stage:** Initial Development-First Module is Implemented.
 
-The project is being developed incrementally, starting with the application structure and main menu, followed by the implementation and testing of individual administrative modules.
+The project is being developed incrementally, Done with the application structure and main menu,  and implemented the User-Management Module .Starting with the second module followed by the implementation and testing of individual administrative modules.
 
 ## Future Enhancements
 
