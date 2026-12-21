@@ -70,6 +70,7 @@ The toolkit follows a modular architecture in which each administrative function
 The main application acts as the entry point and provides a central menu through which users can access the different administrative modules.
 
 Each module is responsible for its respective operations, while shared configuration and logging resources support the overall application.
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/f0428d28-fb98-45e9-9869-fe1ac4377327" />
 
 ## Project Status
 
