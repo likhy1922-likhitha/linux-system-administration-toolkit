@@ -70,15 +70,20 @@ The toolkit follows a modular architecture in which each administrative function
 The main application acts as the entry point and provides a central menu through which users can access the different administrative modules.
 
 Each module is responsible for its respective operations, while shared configuration and logging resources support the overall application.
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/f0428d28-fb98-45e9-9869-fe1ac4377327" />
+<img width="1536" height="1024" alt="Linux Toolkit Architecture Overview" src="https://github.com/user-attachments/assets/e2c87f08-9ee8-4c69-b84f-77c8f7885989" />
+
 
 ## Project Status
 
-**Current Stage:** Initial Development-First Module is Implemented.
+**Current Stage: Initial Development – Core Structure and Two Modules Implemented**
 
-The project is being developed incrementally, Done with the application structure and main menu,  and implemented the User-Management Module .Starting with the second module followed by the implementation and testing of individual administrative modules.
+The main application structure and menu navigation have been developed. The following modules have been implemented:
 
+1. User Management
+2. Permission Management
+
+Both modules are being tested and integrated into the main application. Development will continue with the remaining administrative modules.
 ## Future Enhancements
 
-Additional functionality, improvements, and documentation will be added as the project progresses.
+Additional functionality, improvements, and documentation will be added soon as the project progresses.
 
