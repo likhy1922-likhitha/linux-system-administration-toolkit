@@ -75,14 +75,14 @@ Each module is responsible for its respective operations, while shared configura
 
 ## Project Status
 
-**Current Stage: Initial Development – Core Structure and Two Modules Implemented**
+**Current Stage: Initial Development – Core Structure and Three Modules are Implemented**
 
 The main application structure and menu navigation have been developed. The following modules have been implemented:
 
 1. User Management
 2. Permission Management
-
-Both modules are being tested and integrated into the main application. Development will continue with the remaining administrative modules.
+3. Backup Management
+Three modules are being tested and integrated into the main application. Development will continue with the remaining administrative modules.
 ## Future Enhancements
 
 Additional functionality, improvements, and documentation will be added soon as the project progresses.
