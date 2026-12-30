@@ -1,3 +1,4 @@
+
 # Linux System Administration Toolkit
 
 A Bash-based Linux administration toolkit designed to simplify and automate common Linux system administration tasks.
@@ -41,15 +42,17 @@ The primary objectives of this project are:
    - Check system uptime.
 
 5. **System Health Monitoring**
-   - Monitor CPU and memory utilization.
+   - Monitor system load information.
+   - Check memory utilization.
    - Check disk space and filesystem usage.
-   - Inspect running processes.
-   - Identify potential system resource issues.
+   - Identify resource-consuming processes.
+   - Display system uptime and health information.
 
-6. **System Service Management**
-   - Check the status of Linux services.
-   - Start, stop, and restart selected services.
-   - Inspect service-related information.
+6. **Service Management**
+   - List running Linux services.
+   - Check individual service status.
+   - Start, stop, and restart services.
+   - Enable and disable services at system boot.
 
 ## Technology Stack and Environment
 
@@ -58,11 +61,11 @@ The primary objectives of this project are:
 | CentOS Stream 10 | Linux development and testing environment |
 | Bash Shell Scripting | Implementation of administration tasks |
 | Linux Commands and Utilities | System information and administration |
+| systemd / systemctl | Linux service management |
 | Oracle VirtualBox | Virtualization platform |
 | SSH | Secure remote administration |
 | Git | Version control |
 | GitHub | Source code hosting |
-| Cron / systemd Timers | Planned scheduling enhancements |
 
 ## Project Architecture
 
@@ -72,7 +75,7 @@ The main application acts as the entry point and provides a central menu through
 
 Each module is responsible for its respective operations, making the toolkit easier to maintain, test, and extend.
 
-![Linux System Administration Toolkit Architecture]<img width="1536" height="1024" alt="Linux Toolkit Architecture Overview" src="https://github.com/user-attachments/assets/e2c87f08-9ee8-4c69-b84f-77c8f7885989" />
+![Linux System Administration Toolkit Architecture](https://github.com/user-attachments/assets/e2c87f08-9ee8-4c69-b84f-77c8f7885989)
 
 ## Project Structure
 
@@ -91,8 +94,14 @@ linux-system-administration-toolkit/
 │   ├── backup/
 │   │   └── backup_management.sh
 │   │
-│   └── system/
-│       └── system_info.sh
+│   ├── system/
+│   │   └── system_info.sh
+│   │
+│   ├── monitoring/
+│   │   └── health_check.sh
+│   │
+│   └── services/
+│       └── service_management.sh
 │
 ├── backups/
 │
@@ -102,7 +111,7 @@ linux-system-administration-toolkit/
 
 ## Implemented Modules
 
-The following modules have been developed:
+The following six modules have been developed:
 
 | Module | Implementation |
 |---|---|
@@ -110,8 +119,8 @@ The following modules have been developed:
 | Permission Management | Implemented |
 | Backup Management | Implemented |
 | System Information | Implemented |
-| System Health Monitoring | Planned |
-| Service Management | Planned |
+| System Health Monitoring | Implemented |
+| Service Management | Implemented |
 
 ## Installation and Execution
 
@@ -120,6 +129,7 @@ The following modules have been developed:
 - A Linux environment (CentOS Stream recommended).
 - Bash shell.
 - Git installed on the system.
+- Appropriate administrative privileges for privileged operations.
 
 ### Clone the Repository
 
@@ -139,28 +149,30 @@ cd linux-system-administration-toolkit
 bash scripts/main.sh
 ```
 
-Some administrative operations require appropriate privileges. Run them with the necessary permissions.
+The main menu provides access to all six administrative modules.
+
+Some operations, such as managing users, changing ownership, and controlling system services, require appropriate administrative privileges.
 
 ## Future Enhancements
 
 The following improvements are planned:
 
-- System health monitoring and resource utilization checks.
-- Linux service management.
 - Scheduled backup automation using Cron or systemd timers.
-- Backup retention and cleanup policies.
+- Backup retention and automatic cleanup policies.
 - Improved error handling and logging.
-- Additional testing and documentation.
+- Additional validation and testing.
+- Enhanced reporting and monitoring features.
 
 ## Learning Outcomes
 
-Through this project, I aim to gain practical experience in:
+Through this project, I have gained practical experience in:
 
 - Linux system administration.
 - Bash scripting and automation.
 - User and permission management.
 - Backup and restoration operations.
 - Linux system monitoring.
+- Linux service management using systemctl.
 - Git and GitHub version control.
 
 ---
@@ -170,3 +182,4 @@ Through this project, I aim to gain practical experience in:
 **Author:** Likhitha Sanaboina
 
 **GitHub Repository:** [Linux System Administration Toolkit](https://github.com/likhy1922-likhitha/linux-system-administration-toolkit)
+

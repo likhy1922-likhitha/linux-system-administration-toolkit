@@ -1,9 +1,17 @@
+# Ignore generated log files
 logs/*
 !logs/.gitkeep
+
+# Ignore generated backup files
 backups/*
 !backups/.gitkeep
+
+# Ignore temporary and backup files
 *.log
 *.tmp
 *.bak
 *.swap
+
+# Ignore Vim swap files
+*.swp
 *.swo
