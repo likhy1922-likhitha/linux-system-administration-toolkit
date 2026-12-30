@@ -7,20 +7,21 @@ echo "====================Welcome To Linux System Admini Tool Kit===============
 
 echo ""
 menu(){
-echo "===Main menu==="
-
-echo "1.User Management.
-2.Permission Management.
-3.Backup Management.
-4.System Information.
-5.System Health check Monitoring.
-6.Services Management.
-7.Exist.
-"
+    echo "================================================"
+    echo "       Linux System Administration Toolkit"
+    echo "================================================"
+    echo "1. User Management"
+    echo "2. Permission Management"
+    echo "3. Backup Management"
+    echo "4. System Information"
+    echo "5. System Health Monitoring"
+    echo "6. Service Management"
+    echo "7. Exit"
+    echo "================================================"
 }
 input_taking(){
 echo ""
-read -p  "Choose the action which you want to perform from above listed. " task
+read -p  "Choose an option:  " task
 echo ""
 }
 #------------------------------------defining the file path---------------------------------------------
@@ -82,9 +83,12 @@ do
                         	echo "Error :file not found at $service_management"
                		 fi
               		  ;;
-		7)	exit 0
-                	;;
-		*)  echo "Invalid option! Please select a number between 1 and 7."
+		7)
+   			 echo "Thank you for using Linux System Administration Toolkit!"
+   			 exit 0
+   			 ;;
+		*)
+			echo "Inavlid option please Enter between 1 to 7 "
 	esac
 
 done
