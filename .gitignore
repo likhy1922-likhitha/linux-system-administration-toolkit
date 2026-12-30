@@ -5,3 +5,5 @@ backups/*
 *.log
 *.tmp
 *.bak
+*.swap
+*.swo
